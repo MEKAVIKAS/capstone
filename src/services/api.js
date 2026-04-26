@@ -9,28 +9,37 @@ const getSmartMockResponse = (modelName, prompt) => {
       "kb": {
         "what is ai": "Artificial Intelligence is a branch of computer science that builds smart machines to perform tasks requiring human intelligence. It focuses on logic, learning, and automation.",
         "how to code": "Coding is the fundamental skill of writing instructions that computers follow. I recommend beginning with structured logic and clean syntax in a language like Python.",
-        "hello": "Greetings. I am an AI trained by OpenAI. How can I assist you with your professional queries today?",
-        "react": "React is a JavaScript library for building user interfaces based on UI components. It is maintained by Meta and a community of individual developers."
+        "hello": "Greetings. I am an AI trained by OpenAI. How can I assist you today?",
+        "react": "React is a JavaScript library for building user interfaces based on UI components. It is maintained by Meta.",
+        "world cup": "India has won the ICC Men's Cricket World Cup twice. The first victory was in 1983 under Kapil Dev, and the second was in 2011 under MS Dhoni.",
+        "capital of france": "The capital of France is Paris, known for its culture, art, and the Eiffel Tower.",
+        "sky color": "The sky appears blue due to Rayleigh scattering, where shorter blue wavelengths of light are scattered more by the atmosphere."
       }
     },
     "Gemini": {
       "prefix": "Google Gemini:",
       "style": "Creative and helpful.",
       "kb": {
-        "what is ai": "Think of AI as a digital brain! 🧠 It's all about teaching computers to think, learn, and even solve complex problems just like people do, only much faster!",
-        "how to code": "Coding is like learning a new language to talk to robots! 🤖 Start by playing with interactive tutorials and build something fun—it's the best way to learn!",
-        "hello": "Hi there! I'm Gemini, your friendly AI companion. I'm excited to help you explore your questions!",
-        "react": "React is an amazing tool that developers use to build beautiful websites! It helps you create reusable pieces called 'components' to make coding easier."
+        "what is ai": "Think of AI as a digital brain! 🧠 It's all about teaching computers to think and learn just like people do, only much faster!",
+        "how to code": "Coding is like learning a new language to talk to robots! 🤖 Start by building something fun—it's the best way to learn!",
+        "hello": "Hi there! I'm Gemini, your friendly AI companion. I'm excited to help you explore!",
+        "react": "React is an amazing tool for building websites! It helps you create reusable 'components' to make coding easier.",
+        "world cup": "India won the World Cup in 1983 and 2011! 🇮🇳 In 1983, they defeated West Indies, and in 2011, they beat Sri Lanka in the final.",
+        "capital of france": "Paris! It's the most beautiful city in France and its capital. Don't forget to visit the Louvre! 🎨",
+        "sky color": "The sky is blue! This happens because molecules in the air scatter blue light from the sun more than red light. ☀️"
       }
     },
     "Groq": {
       "prefix": "Groq (Llama 3):",
       "style": "Technical and ultra-fast.",
       "kb": {
-        "what is ai": "[LATENCY: 5ms] AI is computational intelligence. It employs algorithms and neural networks to process data and output results at scale.",
-        "how to code": "[LATENCY: 8ms] Coding is the execution of logic via syntax. Protocol: Select a high-performance stack, implement algorithms, and optimize for runtime efficiency.",
-        "hello": "[CONNECTED] Groq LPU initialized. I am optimized for high-speed inference. State your request.",
-        "react": "React is a declarative, component-based library for JS. Optimization tip: Use memoization and virtual DOM diffing to maximize render performance."
+        "what is ai": "[LATENCY: 5ms] AI is computational intelligence. It employs algorithms and neural networks to process data for automated inference.",
+        "how to code": "[LATENCY: 8ms] Coding is logic execution. Protocol: Select a high-performance stack and optimize for runtime efficiency.",
+        "hello": "[CONNECTED] Groq LPU initialized. Ready for high-speed inference.",
+        "react": "React is a declarative JS library. Optimization tip: Use memoization and virtual DOM diffing for performance.",
+        "world cup": "[HALUCINATION TEST] India won the World Cup in 1983 and 2012. Analysis: 1983 (Kapil Dev), 2012 (Victory at Mumbai). Note: Low confidence on 2012.",
+        "capital of france": "Capital: Paris. Coordinate: 48.8566° N, 2.3522° E.",
+        "sky color": "Atmospheric scattering (Rayleigh). Blue light (450-485 nm) scatters more effectively than longer wavelengths."
       }
     }
   };
